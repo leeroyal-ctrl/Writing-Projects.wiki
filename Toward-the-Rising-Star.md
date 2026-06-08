@@ -23,7 +23,7 @@ From the instructions, their is an implication the stream will get stronger the 
 Those with Receivers form a collective
 Some with receivers are drawn toward the source of the stream, some are not
 The collective commissions a ship to seek out the source 
-Earth commissions a group with recover's andx tghe new ship to find the ship
+Earth commissions a group with recover's and the new ship to find the ship
 
 
 
@@ -31,12 +31,77 @@ Earth commissions a group with recover's andx tghe new ship to find the ship
 
 
 
-# I need A a mechanist for each of the three persons of the trinity and 3 in ( call of a distiant star?)
-# I need a reason and commission for the trip
-# I Need a starship
-# -Horizon's Seed
+## I need A a mechanism for each of the three persons of the trinity and 3 in ( call of a distant star?)
+* Holy Spirit Particle Stream structured like a neutrno, and can be activated by purposeful God's affect on the gluons among the Quarks
+* God as larger and smaller than all things ominpotent an ominpresent the Source of all things "Fons Omnium Rerum) source of all things
+* Messenger
+* Enemy, who created the original detuning from the Fons Ominum Stream
 
-Whay are th
+
+## I need a reason and commission for the trip
+* The instructions said a journey was essential
+* The assumed increase of Fons Omnium particle density as you got closer to it
+* The Purpose of receiving the Fons Ominum was so Find, get closer to the "Fons"
+* 
+
+
+## I Need a starship
+  -Horizon Seed
+
+ 
+## Characters
+* Those that reject the tuning
+* Those with receivers that want to stay behind
+* Those with receivers that Go
+
+  * Explorers / Ambassadors / "on to the next" anxt: "sitting too long"
+
+  * Ship settlers "Safe in the ship" Anxt: around Non receiver bearers"
+
+  * Planters  / Ambassadors " FInding my heart people" Anxt: around Ship setlers"
+
+  * Pharisees "Rule Followers"   Anxt: violaiton of any rules, and they have rules for everything and everyone"
+
+
+
+  *  Samwise Shimron "a doer, a passion for serving and supporting the vision of others" Anxt no one esle's vision to serve"  
+
+  * Instruction follower, but receiver rejector
+
+  * Aligned and on the path
+
+  * Instruction follower, but receiver rejector
+
+Situationships: temporarily stuck
+
+
+
+Defualt old bad habits:
+
+:   * Eddy Floaters "stuck in a comfortable eddy on the stream side" Anxt: anything or anyone outside my Edd
+
+ 
+Modes or cycles
+
+  * Aligned and on the path
+  * In states: Battle, Rest, Spinup, Injury, Recovery, Dissipation 
+  * Entangled, untangling, resetting
+  * Rebalancing
+
+ 
+  
+OUtline
+
+1. State of Decline
+
+
+
+
+2. The discovery Why
+* The missing Ellement
+* The Messenger
+* The Tuning
+
 
 
 
