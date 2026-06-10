@@ -9,8 +9,8 @@ _________________________________
 ## Systematic Devotions
 ### [Plan](https://github.com/leeroyal-ctrl/Writing-Projects/wiki/Candlewatch--Devotion-plan)
 
-### [Candlewath](url)
-### [Candlewath](url)
+### [The morning Watch](url)
+### [The Watchman’s Hearth](url)
 _________________________________
 ## Technical
 _________________________________
