@@ -12,7 +12,7 @@
 
 ## Systematic Devotions
 
-### [Plan](url)
+### [Plan](https://github.com/leeroyal-ctrl/Writing-Projects/wiki/Candlewatch--Devotion-plan)
 
 ### [Candlewath](url)
 
