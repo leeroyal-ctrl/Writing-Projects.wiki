@@ -12,7 +12,9 @@ _________________________________
 ### [The morning Watch](url)
 ### [The Watchman’s Hearth](url)
 _________________________________
-## Technical
+## Geopolitical
+* [A Bill to Require Elected Official Integrity](https://github.com/leeroyal-ctrl/Writing-Projects/wiki/Presidential-Conflict-of-Interest-and-Public-Trust-Act)
+
 _________________________________
 ##  Advancing the kingdom
 _________________________________
